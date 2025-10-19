@@ -1,0 +1,85 @@
+{
+    "todos": [
+      { "id": 1, "value": "Complete UI for Navbar" },
+      { "id": 2, "value": "Fix login authentication error" },
+      { "id": 3, "value": "Integrate feeds API" },
+      { "id": 4, "value": "Add responsive design for mobile" },
+      { "id": 5, "value": "Update project README file" },
+      { "id": 6, "value": "Test all components before deploy" }
+    ],
+  
+    "posts": [
+      {
+        "id": 1,
+        "username": "gaurav_sharma",
+        "avatar": "https://randomuser.me/api/portraits/men/11.jpg",
+        "message": "Just finished building a clean responsive Navbar in React 🔥 Loving how smooth it looks!",
+        "likes": 124,
+        "comments": 12,
+        "time": "2 hours ago"
+      },
+      {
+        "id": 2,
+        "username": "codewithneha",
+        "avatar": "https://randomuser.me/api/portraits/women/21.jpg",
+        "message": "Learning React Native today — it’s so cool how easily you can build mobile apps with JS 💙📱",
+        "likes": 89,
+        "comments": 8,
+        "time": "4 hours ago"
+      },
+      {
+        "id": 3,
+        "username": "dev_amit",
+        "avatar": "https://randomuser.me/api/portraits/men/23.jpg",
+        "message": "Dark mode activated 🌙 Minimal, clean, and aesthetic. #UI #Frontend",
+        "likes": 152,
+        "comments": 25,
+        "time": "Yesterday"
+      },
+      {
+        "id": 4,
+        "username": "tech_diaries",
+        "avatar": "https://randomuser.me/api/portraits/women/33.jpg",
+        "message": "Don’t just code, build experiences. 💡",
+        "likes": 210,
+        "comments": 40,
+        "time": "2 days ago"
+      }
+    ],
+  
+    "feeds": [
+      {
+        "id": 1,
+        "title": "React 19 Released 🚀",
+        "description": "React 19 introduces Server Components, improved Suspense, and faster rendering performance.",
+        "image": "https://picsum.photos/seed/react19/600/400",
+        "source": "React Blog",
+        "time": "3 hours ago"
+      },
+      {
+        "id": 2,
+        "title": "JavaScript Trends 2025 📈",
+        "description": "TypeScript and Bun.js are dominating this year! Developers are loving the DX improvements.",
+        "image": "https://picsum.photos/seed/js2025/600/400",
+        "source": "Dev.to",
+        "time": "6 hours ago"
+      },
+      {
+        "id": 3,
+        "title": "10 Tips for Clean UI Design ✨",
+        "description": "Spacing, contrast, and typography — learn how to design interfaces that look and feel modern.",
+        "image": "https://picsum.photos/seed/design10/600/400",
+        "source": "UX Planet",
+        "time": "1 day ago"
+      },
+      {
+        "id": 4,
+        "title": "GitHub Copilot now supports React Native ⚛️",
+        "description": "GitHub Copilot adds better autocompletion and linting support for React Native developers.",
+        "image": "https://picsum.photos/seed/copilot/600/400",
+        "source": "GitHub News",
+        "time": "2 days ago"
+      }
+    ]
+  }
+  
